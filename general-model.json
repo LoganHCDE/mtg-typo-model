@@ -1,0 +1,22 @@
+{
+  "kind": "logistic",
+  "weights": [
+    0.865764,
+    0.000017,
+    -0.000337,
+    1.320894,
+    0.698188,
+    0.280724,
+    0.323868,
+    0.515119,
+    -1.716768,
+    -0.006798,
+    -0.279957
+  ],
+  "rejectTwoEditRisk": false,
+  "anchorLetters": 4,
+  "allowAnchoredCompound": true,
+  "threshold": 0.9783727754397125,
+  "allowNormalization": true,
+  "maxEdits": 2
+}
